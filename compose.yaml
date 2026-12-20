@@ -1,0 +1,12 @@
+services:
+  fidem:
+    build: .
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Set a unique admin password in .env}
+    volumes:
+      - orders:/data
+    restart: unless-stopped
+volumes:
+  orders:

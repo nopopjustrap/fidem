@@ -1,0 +1,1163 @@
+[
+  {
+    "series": "DoubleHard",
+    "sku": "DH32x107x1030HSS",
+    "mm": 0,
+    "w": 32,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "DH32x114x0929HSS",
+    "mm": 0,
+    "w": 32,
+    "th": 114,
+    "pr": "9/29",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "DH35x100x1030HSS",
+    "mm": 0,
+    "w": 35,
+    "th": 100,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "DH35x107x1030HSS",
+    "mm": 0,
+    "w": 35,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "DH35x107x0929HSS",
+    "mm": 0,
+    "w": 35,
+    "th": 107,
+    "pr": "9/29",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "DH38x114x1030HSS",
+    "mm": 0,
+    "w": 38,
+    "th": 114,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "DH38x114x0929HSS",
+    "mm": 0,
+    "w": 38,
+    "th": 114,
+    "pr": "9/29",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "DH40x100x1030HSS",
+    "mm": 0,
+    "w": 40,
+    "th": 100,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "MaxFLEX",
+    "sku": "MF32x107x1030HSS",
+    "mm": 0,
+    "w": 32,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "MaxFLEX",
+    "sku": "MF35x100x1030HSS",
+    "mm": 0,
+    "w": 35,
+    "th": 100,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "MaxFLEX",
+    "sku": "MF35x107x0929HSS",
+    "mm": 0,
+    "w": 35,
+    "th": 107,
+    "pr": "9/29",
+    "models": []
+  },
+  {
+    "series": "MaxFLEX",
+    "sku": "MF38x114x1030HSS",
+    "mm": 0,
+    "w": 38,
+    "th": 114,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "Timbery",
+    "sku": "TU32x107x1030HSS",
+    "mm": 0,
+    "w": 32,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "Timbery",
+    "sku": "TU35x100x1030HSS",
+    "mm": 0,
+    "w": 35,
+    "th": 100,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "Timbery",
+    "sku": "TU35x107x1030HSS",
+    "mm": 0,
+    "w": 35,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "Timbery",
+    "sku": "TU38x114x1030HSS",
+    "mm": 0,
+    "w": 38,
+    "th": 114,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "Timbery",
+    "sku": "TU38x114x0929HSS",
+    "mm": 0,
+    "w": 38,
+    "th": 114,
+    "pr": "9/29",
+    "models": []
+  },
+  {
+    "series": "Timbery",
+    "sku": "TU40x100x1030HSS",
+    "mm": 0,
+    "w": 40,
+    "th": 100,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH0734-273",
+    "mm": 2730,
+    "w": 32,
+    "th": 107,
+    "pr": "7/34",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH1030-273",
+    "mm": 2730,
+    "w": 32,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH0734-276",
+    "mm": 2760,
+    "w": 32,
+    "th": 107,
+    "pr": "7/34",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH1030-276",
+    "mm": 2760,
+    "w": 32,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH0734-311",
+    "mm": 3110,
+    "w": 32,
+    "th": 107,
+    "pr": "7/34",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH1030-311",
+    "mm": 3110,
+    "w": 32,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH0734-320",
+    "mm": 3200,
+    "w": 32,
+    "th": 107,
+    "pr": "7/34",
+    "models": ["LX30"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH1030-320",
+    "mm": 3200,
+    "w": 32,
+    "th": 107,
+    "pr": "10/30",
+    "models": ["LX30"]
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2735IH1030-320",
+    "mm": 3200,
+    "w": 35,
+    "th": 107,
+    "pr": "10/30",
+    "models": ["LX30"]
+  },
+  {
+    "series": "BiMETAL",
+    "sku": "BBS2734HS1030-320",
+    "mm": 3200,
+    "w": 34,
+    "th": 107,
+    "pr": "10/30",
+    "models": ["LX30"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH0734-327",
+    "mm": 3270,
+    "w": 32,
+    "th": 107,
+    "pr": "7/34",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH1030-327",
+    "mm": 3270,
+    "w": 32,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2735IH1030-327",
+    "mm": 3270,
+    "w": 35,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH0734-333",
+    "mm": 3330,
+    "w": 32,
+    "th": 107,
+    "pr": "7/34",
+    "models": ["LX50"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH1030-333",
+    "mm": 3330,
+    "w": 32,
+    "th": 107,
+    "pr": "10/30",
+    "models": ["LX50"]
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2735IH1030-333",
+    "mm": 3330,
+    "w": 35,
+    "th": 107,
+    "pr": "10/30",
+    "models": ["LX50"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH0734-358",
+    "mm": 3580,
+    "w": 32,
+    "th": 107,
+    "pr": "7/34",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH1030-358",
+    "mm": 3580,
+    "w": 32,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH0734-367",
+    "mm": 3670,
+    "w": 32,
+    "th": 107,
+    "pr": "7/34",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH1030-367",
+    "mm": 3670,
+    "w": 32,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2735IH1030-367",
+    "mm": 3670,
+    "w": 35,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH0734-380",
+    "mm": 3800,
+    "w": 32,
+    "th": 107,
+    "pr": "7/34",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH1030-380",
+    "mm": 3800,
+    "w": 32,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2735IH1030-380",
+    "mm": 3800,
+    "w": 35,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH0734-384",
+    "mm": 3840,
+    "w": 32,
+    "th": 107,
+    "pr": "7/34",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH1030-384",
+    "mm": 3840,
+    "w": 32,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH0734-393",
+    "mm": 3930,
+    "w": 32,
+    "th": 107,
+    "pr": "7/34",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH1030-393",
+    "mm": 3930,
+    "w": 32,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH0734-396",
+    "mm": 3960,
+    "w": 32,
+    "th": 107,
+    "pr": "7/34",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH1030-396",
+    "mm": 3960,
+    "w": 32,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3732IH0734-401",
+    "mm": 4010,
+    "w": 32,
+    "th": 114,
+    "pr": "7/34",
+    "models": ["LT10", "LT15", "LT20", "LT40"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3732IH0929-401",
+    "mm": 4010,
+    "w": 32,
+    "th": 114,
+    "pr": "9/29",
+    "models": ["LT10", "LT15", "LT20", "LT40"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3732IH1030-401",
+    "mm": 4010,
+    "w": 32,
+    "th": 114,
+    "pr": "10/30",
+    "models": ["LT10", "LT15", "LT20", "LT40"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3738IH0734-401",
+    "mm": 4010,
+    "w": 38,
+    "th": 114,
+    "pr": "7/34",
+    "models": ["LT40"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3738IH1030-401",
+    "mm": 4010,
+    "w": 38,
+    "th": 114,
+    "pr": "10/30",
+    "models": ["LT40"]
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2735IH0734-401",
+    "mm": 4010,
+    "w": 35,
+    "th": 107,
+    "pr": "7/34",
+    "models": ["LT40"]
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2735IH1030-401",
+    "mm": 4010,
+    "w": 35,
+    "th": 107,
+    "pr": "10/30",
+    "models": ["LT10", "LT15", "LT20", "LT40"]
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX3738IH1030-401",
+    "mm": 4010,
+    "w": 38,
+    "th": 114,
+    "pr": "10/30",
+    "models": ["LT40"]
+  },
+  {
+    "series": "BiMETAL",
+    "sku": "BBS2734HS1030-401",
+    "mm": 4010,
+    "w": 34,
+    "th": 107,
+    "pr": "10/30",
+    "models": ["LT10", "LT15", "LT20", "LT40"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3732IH0734-403",
+    "mm": 4030,
+    "w": 32,
+    "th": 114,
+    "pr": "7/34",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3732IH0929-403",
+    "mm": 4030,
+    "w": 32,
+    "th": 114,
+    "pr": "9/29",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3732IH1030-403",
+    "mm": 4030,
+    "w": 32,
+    "th": 114,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3732IH0734-413",
+    "mm": 4130,
+    "w": 32,
+    "th": 114,
+    "pr": "7/34",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3732IH1030-413",
+    "mm": 4130,
+    "w": 32,
+    "th": 114,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2735IH1030-413",
+    "mm": 4130,
+    "w": 35,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH0734-427",
+    "mm": 4270,
+    "w": 32,
+    "th": 107,
+    "pr": "7/34",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2732IH1030-427",
+    "mm": 4270,
+    "w": 32,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2735IH1030-427",
+    "mm": 4270,
+    "w": 35,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3732IH0734-433",
+    "mm": 4330,
+    "w": 32,
+    "th": 114,
+    "pr": "7/34",
+    "models": ["LT20 Wide", "LT40 Wide"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3732IH0929-433",
+    "mm": 4330,
+    "w": 32,
+    "th": 114,
+    "pr": "9/29",
+    "models": ["LT20 Wide", "LT40 Wide"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3732IH1030-433",
+    "mm": 4330,
+    "w": 32,
+    "th": 114,
+    "pr": "10/30",
+    "models": ["LT20 Wide", "LT40 Wide"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3738IH0734-433",
+    "mm": 4330,
+    "w": 38,
+    "th": 114,
+    "pr": "7/34",
+    "models": ["LT40 Wide"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3738IH1030-433",
+    "mm": 4330,
+    "w": 38,
+    "th": 114,
+    "pr": "10/30",
+    "models": ["LT40 Wide"]
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2735IH0734-433",
+    "mm": 4330,
+    "w": 35,
+    "th": 107,
+    "pr": "7/34",
+    "models": ["LT40 Wide"]
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2735IH1030-433",
+    "mm": 4330,
+    "w": 35,
+    "th": 107,
+    "pr": "10/30",
+    "models": ["LT20 Wide", "LT40 Wide"]
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX3738IH1030-433",
+    "mm": 4330,
+    "w": 38,
+    "th": 114,
+    "pr": "10/30",
+    "models": ["LT40 Wide"]
+  },
+  {
+    "series": "BiMETAL",
+    "sku": "BBS2734HS1030-433",
+    "mm": 4330,
+    "w": 34,
+    "th": 107,
+    "pr": "10/30",
+    "models": ["LT20 Wide", "LT40 Wide"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3732IH0734-440",
+    "mm": 4400,
+    "w": 32,
+    "th": 114,
+    "pr": "7/34",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3732IH1030-440",
+    "mm": 4400,
+    "w": 32,
+    "th": 114,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2735IH1030-440",
+    "mm": 4400,
+    "w": 35,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3732IH0734-447",
+    "mm": 4470,
+    "w": 32,
+    "th": 114,
+    "pr": "7/34",
+    "models": ["LT15 Wide"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3732IH0929-447",
+    "mm": 4470,
+    "w": 32,
+    "th": 114,
+    "pr": "9/29",
+    "models": ["LT15 Wide"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3732IH1030-447",
+    "mm": 4470,
+    "w": 32,
+    "th": 114,
+    "pr": "10/30",
+    "models": ["LT15 Wide"]
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2735IH0734-447",
+    "mm": 4470,
+    "w": 35,
+    "th": 107,
+    "pr": "7/34",
+    "models": []
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2735IH1030-447",
+    "mm": 4470,
+    "w": 35,
+    "th": 107,
+    "pr": "10/30",
+    "models": ["LT15 Wide"]
+  },
+  {
+    "series": "BiMETAL",
+    "sku": "BBS2734HS1030-447",
+    "mm": 4470,
+    "w": 34,
+    "th": 107,
+    "pr": "10/30",
+    "models": ["LT15 Wide"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3732IH0734-453",
+    "mm": 4530,
+    "w": 32,
+    "th": 114,
+    "pr": "7/34",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3732IH0929-453",
+    "mm": 4530,
+    "w": 32,
+    "th": 114,
+    "pr": "9/29",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3732IH1030-453",
+    "mm": 4530,
+    "w": 32,
+    "th": 114,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3738IH0734-460",
+    "mm": 4600,
+    "w": 38,
+    "th": 114,
+    "pr": "7/34",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3738IH1030-460",
+    "mm": 4600,
+    "w": 38,
+    "th": 114,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2735IH1030-460",
+    "mm": 4600,
+    "w": 35,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2750IH0734-467",
+    "mm": 4670,
+    "w": 50,
+    "th": 107,
+    "pr": "7/34",
+    "models": ["LT70"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2750IH1030-467",
+    "mm": 4670,
+    "w": 50,
+    "th": 107,
+    "pr": "10/30",
+    "models": ["LT70"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD5738IH0734-467",
+    "mm": 4670,
+    "w": 38,
+    "th": 127,
+    "pr": "7/34",
+    "models": ["LT70"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD5738IH1030-467",
+    "mm": 4670,
+    "w": 38,
+    "th": 127,
+    "pr": "10/30",
+    "models": ["LT70"]
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2735IH1030-467",
+    "mm": 4670,
+    "w": 35,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2750IH1030-467",
+    "mm": 4670,
+    "w": 50,
+    "th": 107,
+    "pr": "10/30",
+    "models": ["LT70"]
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX3738IH1030-467",
+    "mm": 4670,
+    "w": 38,
+    "th": 114,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "BiMETAL",
+    "sku": "BBS2734HS1030-467",
+    "mm": 4670,
+    "w": 34,
+    "th": 107,
+    "pr": "10/30",
+    "models": ["LT70"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2750IH0734-480",
+    "mm": 4800,
+    "w": 50,
+    "th": 107,
+    "pr": "7/34",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2750IH1030-480",
+    "mm": 4800,
+    "w": 50,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3738IH0734-480",
+    "mm": 4800,
+    "w": 38,
+    "th": 114,
+    "pr": "7/34",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3738IH1030-480",
+    "mm": 4800,
+    "w": 38,
+    "th": 114,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2735IH1030-480",
+    "mm": 4800,
+    "w": 35,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX3738IH1030-480",
+    "mm": 4800,
+    "w": 38,
+    "th": 114,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3738IH0734-493",
+    "mm": 4930,
+    "w": 38,
+    "th": 114,
+    "pr": "7/34",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3738IH1030-493",
+    "mm": 4930,
+    "w": 38,
+    "th": 114,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2735IH1030-493",
+    "mm": 4930,
+    "w": 35,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2750IH0734-500",
+    "mm": 5000,
+    "w": 50,
+    "th": 107,
+    "pr": "7/34",
+    "models": ["LT70 Wide"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2750IH0929-500",
+    "mm": 5000,
+    "w": 50,
+    "th": 107,
+    "pr": "9/29",
+    "models": ["LT70 Wide"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD2750IH1030-500",
+    "mm": 5000,
+    "w": 50,
+    "th": 107,
+    "pr": "10/30",
+    "models": ["LT70 Wide"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD5738IH0734-500",
+    "mm": 5000,
+    "w": 38,
+    "th": 127,
+    "pr": "7/34",
+    "models": ["LT70 Wide"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD5738IH1030-500",
+    "mm": 5000,
+    "w": 38,
+    "th": 127,
+    "pr": "10/30",
+    "models": ["LT70 Wide"]
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2735IH1030-500",
+    "mm": 5000,
+    "w": 35,
+    "th": 107,
+    "pr": "10/30",
+    "models": ["LT70 Wide"]
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2750IH1030-500",
+    "mm": 5000,
+    "w": 50,
+    "th": 107,
+    "pr": "10/30",
+    "models": ["LT70 Wide"]
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX3738IH1030-500",
+    "mm": 5000,
+    "w": 38,
+    "th": 114,
+    "pr": "10/30",
+    "models": ["LT70 Wide"]
+  },
+  {
+    "series": "BiMETAL",
+    "sku": "BBS2734HS1030-500",
+    "mm": 5000,
+    "w": 34,
+    "th": 107,
+    "pr": "10/30",
+    "models": ["LT70 Wide"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3738IH0734-533",
+    "mm": 5330,
+    "w": 38,
+    "th": 114,
+    "pr": "7/34",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3738IH1030-533",
+    "mm": 5330,
+    "w": 38,
+    "th": 114,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX3738IH1030-533",
+    "mm": 5330,
+    "w": 38,
+    "th": 114,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2750IH1030-540",
+    "mm": 5400,
+    "w": 50,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3732IH0734-547",
+    "mm": 5470,
+    "w": 32,
+    "th": 114,
+    "pr": "7/34",
+    "models": ["LX250"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3732IH0929-547",
+    "mm": 5470,
+    "w": 32,
+    "th": 114,
+    "pr": "9/29",
+    "models": ["LX250"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD3732IH1030-547",
+    "mm": 5470,
+    "w": 32,
+    "th": 114,
+    "pr": "10/30",
+    "models": ["LX250"]
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2735IH1030-547",
+    "mm": 5470,
+    "w": 35,
+    "th": 107,
+    "pr": "10/30",
+    "models": ["LX250"]
+  },
+  {
+    "series": "BiMETAL",
+    "sku": "BBS2734HS1030-547",
+    "mm": 5470,
+    "w": 34,
+    "th": 107,
+    "pr": "10/30",
+    "models": ["LX250"]
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD5738IH0734-560",
+    "mm": 5600,
+    "w": 38,
+    "th": 127,
+    "pr": "7/34",
+    "models": []
+  },
+  {
+    "series": "DoubleHard",
+    "sku": "BD5738IH1030-560",
+    "mm": 5600,
+    "w": 38,
+    "th": 127,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2750IH1030-560",
+    "mm": 5600,
+    "w": 50,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  },
+  {
+    "series": "ExtraCut",
+    "sku": "BX2750IH1030-600",
+    "mm": 6000,
+    "w": 50,
+    "th": 107,
+    "pr": "10/30",
+    "models": []
+  }
+]
