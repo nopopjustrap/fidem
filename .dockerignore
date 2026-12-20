@@ -1,8 +1,0 @@
-.git
-.env*
-*.pem
-*.log
-data
-*.sqlite*
-node_modules
-dist
