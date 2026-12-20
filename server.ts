@@ -34,6 +34,10 @@ const schema = z
     v.kind === "Заказ" ? v.items.length > 0 : v.items.length === 0,
   );
 const update = z.object({ id: z.string().uuid(), status: z.enum(statuses) });
+const passwd = process.env.ADMIN_PASSWORD || "";
+const enabled = passwd.trim().length >= 20;
+if (!enabled && process.env.NODE_ENV === "production")
+  throw new Error("Задайте ADMIN_PASSWORD длиной от 20 символов для доступа к заявкам.");
 const directory = process.env.DATA_DIR || "data";
 mkdirSync(directory, { recursive: true, mode: 0o700 });
 const db = new DatabaseSync(join(directory, "orders.sqlite"));
@@ -55,8 +59,6 @@ const insert = db.prepare(
 );
 const list = db.prepare("SELECT * FROM orders ORDER BY created DESC");
 const change = db.prepare("UPDATE orders SET status=? WHERE id=?");
-const passwd = process.env.ADMIN_PASSWORD || "";
-const enabled = passwd.length >= 20;
 if (!enabled)
   console.warn(
     "Панель /orders отключена. Задайте ADMIN_PASSWORD длиной от 20 символов.",

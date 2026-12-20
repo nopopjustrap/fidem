@@ -1,3 +1,4 @@
+import { spawnSync } from "node:child_process";
 import { test } from "node:test";
 import { strict as assert } from "node:assert";
 import { mkdtempSync, rmSync, readFileSync } from "node:fs";
@@ -86,4 +87,24 @@ test("Storefront, catalog, orders and manager access", async (t) => {
     patch.status,
   );
   db.close();
+  for (const kind of ["Обратный звонок", "Подбор пилы", "Прайс-лист"]) {
+    const response = await send({ ...order, kind, items: [] });
+    assert.equal(response.status, 201);
+    const { id } = await response.json();
+    const records = await (await get("/orders/api", auth)).json();
+    assert.ok(records.some(row => row.kind === kind && row.id.toUpperCase().startsWith(id)));
+  }
+});
+
+test("Production requires manager access", (t) => {
+  const dir = mkdtempSync(join(tmpdir(), "fidem-config-"));
+  t.after(() => rmSync(dir, { recursive: true, force: true }));
+  for (const password of ["", "short", " ".repeat(24)]) {
+    const result = spawnSync(process.execPath, ["dist/server.mjs"], {
+      env: { ...process.env, DATA_DIR: dir, PORT: "0", NODE_ENV: "production", ADMIN_PASSWORD: password },
+      encoding: "utf8", timeout: 3000,
+    });
+    assert.equal(result.status, 1);
+    assert.match(result.stderr, /ADMIN_PASSWORD/);
+  }
 });
